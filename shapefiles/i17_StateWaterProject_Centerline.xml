@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><metadata>
+    <idinfo>
+        <citation>
+            <citeinfo>
+                <origin/>
+                <title>i17_StateWaterProject_Centerline</title>
+                <onlink>https://utility.arcgis.com/usrsvcs/servers/0c1e0a5ca1ba488ea740fa0d654df4c8/rest/services/Structure/i17_StateWaterProject_Centerline/MapServer</onlink>
+            </citeinfo>
+        </citation>
+        <descript>
+            <abstract>The purpose of this feature class is to delineate an approximate centerline for the State Water Project canals.This dataset is current as of 5/20/2025.</abstract>
+            <purpose>This centerline has a multitude of potential uses for project tracking and spatial analysis. It is suitable for use as the base for a linear referencing system to record information about the State Water Project canal system, as a component of a hydrologic model, or simply as a cartographic element on both small and large scale maps. The associated data are considered DWR enterprise GIS data, which meet all appropriate requirements of the DWR Spatial Data Standards, specifically the DWR Spatial Data Standard version 2.1, dated March 9, 2016. DWR makes no warranties or guarantees —either expressed or implied — as to the completeness, accuracy, or correctness of the data. DWR neither accepts nor assumes liability arising from or for any incorrect, incomplete, or misleading subject data. Comments, problems, improvements, updates, or suggestions should be forwarded to gis@water.ca.gov.</purpose>
+        </descript>
+        <spdom>
+            <bounding>
+                <westbc>-122.225048160408</westbc>
+                <eastbc>-116.967513072623</eastbc>
+                <northbc>39.5442605569096</northbc>
+                <southbc>33.8362009546659</southbc>
+            </bounding>
+        </spdom>
+        <keywords>
+            <theme>
+                <themekt>None</themekt>
+                <themekey>Structure</themekey>
+                <themekey>California</themekey>
+                <themekey>centerline</themekey>
+                <themekey>SWP</themekey>
+                <themekey>State Water Project</themekey>
+                <themekey>utilities</themekey>
+                <themekey>Communication</themekey>
+                <themekey>2019</themekey>
+                <themekey>DWR GIS Atlas</themekey>
+            </theme>
+        </keywords>
+        <accconst>None</accconst>
+        <useconst>The original source projection of the DWR GIS atlas dataset was SWP 2016 Oblique Mercator. For copies of data in original projection, please contact DWR directly.DWR makes no warranties or guarantees —either expressed or implied — as to the completeness, accuracy, or correctness of the data. DWR neither accepts nor assumes liability arising from or for any incorrect, incomplete, or misleading subject data.</useconst>
+        <datacred>DWR DOE Geodetic - Geospatial Data Support Section</datacred>
+    </idinfo>
+    <metainfo>
+        <metc>
+            <cntinfo>
+                <cntorgp>
+                    <cntorg>California Department of Water Resources</cntorg>
+                </cntorgp>
+            </cntinfo>
+        </metc>
+        <metstdn>FGDC Content Standard for Digital Geospatial Metadata</metstdn>
+        <metstdv>FGDC-STD-001-1998</metstdv>
+        <mettc>local time</mettc>
+    </metainfo>
+</metadata>
